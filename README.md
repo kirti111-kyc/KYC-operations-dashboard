@@ -6,9 +6,9 @@ A two-page Power BI dashboard that tracks KYC onboarding and periodic-review ope
 
 ## Preview
 
-![Page 1 - KYC Operations Overview](images/page1_overview.png)
+![Page 1 - KYC Operations Overview](page1_overview.png)
 
-![Page 2 - Quality and Team](images/page2_quality_team.png)
+![Page 2 - Quality and Team](page2_quality_team.png)
 
 ## What it shows
 
